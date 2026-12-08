@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><style>
+html,body{background:#F4ECDF}
+.pat{position:absolute;left:0;right:0;top:0;height:470px;opacity:.9}
+.fade{position:absolute;left:0;right:0;top:300px;height:180px;background:linear-gradient(#F4ECDF00,#F4ECDF)}
+.card{position:absolute;left:84px;right:84px;top:430px;bottom:190px;display:flex;flex-direction:column;justify-content:center}
+.kick{color:#A4472A}
+.q{font-family:HRPSerif;font-style:italic;font-size:var(--hs,96px);line-height:1.04;color:#1B1A17;margin-top:30px}
+.q b{font-style:italic;font-weight:400;color:#0B4FC4}
+.rule{width:120px;height:3px;background:#A4472A;margin:54px 0 34px}
+.by{font-family:HRPSans;font-weight:600;font-size:34px;color:#1B1A17}
+.by span{display:block;font-weight:400;color:#6B6356;margin-top:6px;font-size:30px}
+.logo{top:auto;bottom:52px;right:64px;width:280px}
+.site{left:84px;color:#6B6356}
+</style></head><body>
+<svg class="pat" viewBox="0 0 1080 430" preserveAspectRatio="xMidYMin slice"><defs>
+<pattern id="z" width="120" height="120" patternUnits="userSpaceOnUse">
+<rect width="120" height="120" fill="#F4ECDF"/>
+<g transform="translate(60 60)" fill="none" stroke-width="3">
+<polygon points="0,-46 13,-13 46,0 13,13 0,46 -13,13 -46,0 -13,-13" stroke="#A4472A"/>
+<rect x="-24" y="-24" width="48" height="48" transform="rotate(45)" stroke="#0B4FC4" opacity=".55"/>
+<rect x="-24" y="-24" width="48" height="48" stroke="#0B4FC4" opacity=".55"/>
+<circle r="6" fill="#A4472A" stroke="none"/></g>
+<g fill="#C9A66B" opacity=".5"><circle cx="0" cy="0" r="4"/><circle cx="120" cy="0" r="4"/><circle cx="0" cy="120" r="4"/><circle cx="120" cy="120" r="4"/></g>
+</pattern></defs><rect width="1080" height="430" fill="url(#z)"/></svg>
+<div class="fade"></div>
+<div class="card" style="--hs:{{SIZE}}px"><div class="kick">{{KICK}}</div><div class="q">{{QUOTE}}</div><div class="rule"></div><div class="by">{{NAME}}<span>{{ROLE}}</span></div></div>
+<div class="site">hrptravel.com</div><img class="logo" src="logo.png">
+</body></html>

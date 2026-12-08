@@ -4,7 +4,8 @@ Usage: python3 studio/render.py spec.json
 spec.json = [{"tpl": "t_faq.html", "out": "posts/2026-12-02/faq.png", "vars": {...}}, ...]
 Paths in "out" are relative to the repo root. Prints each output and any layout warnings
 (text running off the canvas or overlapping another block). Always look at the PNG before posting.
-Templates: t_faq, t_headline, t_number, t_poll, t_steps (all 1080x1350, 4:5, safe on IG/LinkedIn/X).
+Templates: t_faq, t_headline, t_number, t_poll, t_steps, t_story_founder, t_story_scenario, t_story_news
+(all 1080x1350, 4:5, safe on IG/LinkedIn/X). A 'WARN off-canvas: logo' on the story templates is expected (logo sits low).
 In HEAD, wrap the accent words in <b>...</b> to make them blue.
 """
 import json, sys, pathlib, shutil

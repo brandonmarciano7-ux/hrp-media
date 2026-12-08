@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><style>
+.top{position:absolute;left:84px;right:84px;top:200px}
+.top h1{font-size:var(--hs,104px);line-height:1;margin-top:26px}
+.tl{position:absolute;left:84px;right:84px;top:{{TLTOP}}px}
+.ev{position:relative;padding:0 0 40px 70px}
+.ev:before{content:"";position:absolute;left:14px;top:12px;width:20px;height:20px;border-radius:50%;background:var(--blue)}
+.ev:after{content:"";position:absolute;left:23px;top:36px;bottom:0;width:2px;background:var(--line)}
+.ev:last-child:after{display:none}
+.ev.bad:before{background:#C8372D}
+.t{font-family:HRPSans;font-weight:700;font-size:26px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.ev.bad .t{color:#C8372D}
+.d{font-family:HRPSerif;font-size:50px;line-height:1.1;margin-top:8px}
+.tag{position:absolute;left:84px;bottom:62px;font-family:HRPSans;font-size:24px;color:var(--muted);letter-spacing:.06em}
+.site{left:auto;right:84px}
+</style></head><body>
+<img class="logo" src="logo.png">
+<div class="top" style="--hs:{{SIZE}}px"><div class="kick">Picture this</div><h1 class="serif">{{HEAD}}</h1></div>
+<div class="tl list">{{EVENTS}}</div>
+<div class="tag">EXAMPLE SCENARIO</div><div class="site">hrptravel.com</div>
+</body></html>
