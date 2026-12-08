@@ -1,0 +1,1 @@
+hrptravel.com. index.html is the live homepage, unchanged. Guide pages live in their own folders (e.g. charter-merchant-account/index.html) and share assets/guide.css. Add each new page to sitemap.xml.
