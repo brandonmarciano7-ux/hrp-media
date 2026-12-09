@@ -23,11 +23,11 @@ const lines=[...document.querySelectorAll('.l span')];
 window.setT=function(t){
   const endAt=D-2.6;
   const s1=document.getElementById('s1'),s2=document.getElementById('s2');
-  s1.style.opacity = t<endAt ? Math.min(1,t/0.4) : Math.max(0,1-(t-endAt)/0.4);
+  s1.style.opacity = t<endAt ? 1 : Math.max(0,1-(t-endAt)/0.4);
   document.getElementById('lg').style.opacity = t<endAt ? 1 : Math.max(0,1-(t-endAt)/0.4);
-  document.getElementById('k').style.opacity=ease((t-0.2)/0.5);
-  lines.forEach((sp,i)=>{const p=ease((t-0.5-i*0.35)/0.6); sp.style.transform=`translateY(${(1-p)*110}%)`;});
-  const after=0.5+lines.length*0.35+0.4;
+  document.getElementById('k').style.opacity=1; /* frame 0 = full headline so the IG grid cover is never blank */
+  lines.forEach(sp=>{sp.style.transform='none';});
+  const after=0.6;
   document.getElementById('bar').style.width=(ease((t-after)/0.8)*300)+'px';
   const b=document.getElementById('body'),pb=ease((t-after-0.4)/0.7); b.style.opacity=pb; b.style.transform=`translateY(${(1-pb)*20}px)`;
   const pe=ease((t-endAt-0.3)/0.6); s2.style.opacity=pe; s2.style.transform=`scale(${0.96+0.04*pe})`;
