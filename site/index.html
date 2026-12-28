@@ -511,7 +511,8 @@ footer{background:var(--white);padding:40px 0;border-top:1px solid rgba(11,14,26
   .btn-primary,.btn-secondary{padding:14px 22px;font-size:12.5px;}
 }
 </style>
-<script type='text/javascript' src='https://api.netlify.com/t5fAtEXzBSCT3o8aDIgM9eA0QeqOOuQtFCvPkMeCLUD4eQIjeWOHhQR8ZDRKG28tyD-vJ4aRT5BLA5Ht8Dpl1DRUOw1AZokIEbHoJDfGi1N3hz_dKimEhQekuJqemc9mS9V5BVn359wFm2RDzGOiqBsJirNYTQqVrOix3ZaJ5Z6fEalPeBJl0BFMyoHTc8ftY0bFxWiDgQaZuzT2pGloOog8ouJI0liZpJIQNRWUUmr_3hBkIgA9d5-XxlD1rR-AxnPmaY3c59p_HsZLxXtTZ2cGzOs6l1aPXj3lBprcognS-Aq-THdb_NxpfDFWC1f6njX_XLrVvTgVhve7KnQpZylPd14zhvzUwekbyD8Sl-8TWlXXA0Hdi3Wb5vLPrZwxkrSbze6o2QKaJZTRuYHJaFELhZ4W8f-EsSokYTf7GnxjSI5qwLHaco2lzSPi1HsfSb1dTkIIdT4pj5wbs1SBb84i5tcimiwLQnRSXrqZyBUDK_Wuzrux0qW_TxfUPfEuopnjVHGLJZamk8-C68ex'></script></head>
+<script type='text/javascript' src='https://api.netlify.com/t5fAtEXzBSCT3o8aDIgM9eA0QeqOOuQtFCvPkMeCLUD4eQIjeWOHhQR8ZDRKG28tyD-vJ4aRT5BLA5Ht8Dpl1DRUOw1AZokIEbHoJDfGi1N3hz_dKimEhQekuJqemc9mS9V5BVn359wFm2RDzGOiqBsJirNYTQqVrOix3ZaJ5Z6fEalPeBJl0BFMyoHTc8ftY0bFxWiDgQaZuzT2pGloOog8ouJI0liZpJIQNRWUUmr_3hBkIgA9d5-XxlD1rR-AxnPmaY3c59p_HsZLxXtTZ2cGzOs6l1aPXj3lBprcognS-Aq-THdb_NxpfDFWC1f6njX_XLrVvTgVhve7KnQpZylPd14zhvzUwekbyD8Sl-8TWlXXA0Hdi3Wb5vLPrZwxkrSbze6o2QKaJZTRuYHJaFELhZ4W8f-EsSokYTf7GnxjSI5qwLHaco2lzSPi1HsfSb1dTkIIdT4pj5wbs1SBb84i5tcimiwLQnRSXrqZyBUDK_Wuzrux0qW_TxfUPfEuopnjVHGLJZamk8-C68ex'></script><script>(function(w,d,t,u,o){w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t);n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||(o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)};var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i)})(window,document,"script","uetq",{ti:"343295443",enableAutoSpaTracking:true});</script>
+</head>
 <body>
 
 <!-- NAV -->
@@ -1097,6 +1098,7 @@ function submitForm() {
   const payload = {timestamp:new Date().toISOString(),first_name:fname,last_name:lname,phone,email,website,source};
   fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
     .then(r=>console.log('Webhook:',r.status)).catch(e=>console.error(e));
+  try{window.uetq=window.uetq||[];window.uetq.push('event','lead_form_submit',{'event_category':'lead','event_label':'merchant_application'});}catch(e){}
   document.getElementById('signupFormWrap').style.display='none';
   document.getElementById('successPanel').style.display='block';
 }
